@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sivaranjini R | ECE Portfolio - Natural Luxury</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #87CEEB 0%, #F8C8DC 50%, #ffffff 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 2rem;
+        }
+
+        /* Golden Card */
+        .golden-card {
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+            border: 2px solid #FFD700;
+            border-radius: 30px 10px 30px 10px;
+            padding: 3rem;
+            box-shadow: 0 20px 40px rgba(255, 215, 0, 0.3);
+            animation: float 3s ease-in-out infinite;
+            max-width: 500px;
+            z-index: 10;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .golden-card h1 {
+            font-size: 3rem;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .golden-card h1 span {
+            color: #FFD700;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+
+        .title {
+            font-size: 1.2rem;
+            color: #34495e;
+            margin-bottom: 1rem;
+            border-bottom: 2px dashed #FFD700;
+            padding-bottom: 0.5rem;
+        }
+
+        .location {
+            margin-bottom: 1.5rem;
+            color: #2c3e50;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .social-icons a {
+            color: #2c3e50;
+            font-size: 2rem;
+            transition: all 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #FFD700;
+            transform: scale(1.2);
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 30px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 2rem;
+            border-left: 5px solid #FFD700;
+            padding-left: 1rem;
+        }
+
+        /* Education */
+        .edu-item {
+            background: rgba(255, 255, 255, 0.5);
+            padding: 1.5rem;
+            border-radius: 20px;
+            margin-bottom: 1rem;
+            border: 1px solid #87CEEB;
+        }
+
+        /* Core Knowledge */
+        .core-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .core-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 50px;
+            text-align: center;
+            border: 2px solid #FFD700;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        /* Skills Orbit */
+        .orbit-section {
+            text-align: center;
+            padding: 4rem 0;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .skill-badge {
+            background: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 40px;
+            border: 2px solid #87CEEB;
+            font-weight: 600;
+            color: #2c3e50;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); box-shadow: 0 0 20px #FFD700; }
+        }
+
+        /* Programming badges */
+        .prog-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin: 2rem 0;
+        }
+
+        .badge {
+            background: linear-gradient(135deg, #87CEEB, #F8C8DC);
+            padding: 0.5rem 1.5rem;
+            border-radius: 30px;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        /* Project Card */
+        .project-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(10px);
+            border-radius: 30px 10px 30px 10px;
+            padding: 2rem;
+            border: 2px solid #FFD700;
+            transition: all 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(255, 215, 0, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            text-align: center;
+            border-top: 3px solid #FFD700;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .golden-card {
+                margin: 1rem;
+                padding: 1.5rem;
+            }
+            
+            .golden-card h1 {
+                font-size: 2rem;
+            }
+            
+            section {
+                padding: 2rem 1rem;
+            }
+        }
+
+        /* Floating Particles */
+        .particle {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            pointer-events: none;
+            animation: particle 10s infinite;
+        }
+
+        @keyframes particle {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating particles (automatic generate pannum) -->
+    <div id="particles"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="golden-card">
+            <h1>Sivaranjini <span>R</span></h1>
+            <div class="title">Aspiring ECE Engineer | IoT & Embedded Systems Enthusiast</div>
+            <div class="location">
+                <i class="fas fa-map-marker-alt" style="color: #FFD700;"></i>
+                Tamil Nadu, India
+            </div>
+            <div class="social-icons">
+                <a href="https://github.com/rsivaranjini819-blip" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://share.google/CNIKQeAdW3kAAQLqs" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section>
+        <div class="glass-card">
+            <h2>✨ About Me</h2>
+            <p style="font-size: 1.2rem; line-height: 1.8;">
+                Motivated and detail-oriented Electronics and Communication Engineering student with strong interest in IoT, Embedded Systems, and Core Electronics. Passionate about designing smart electronic systems, sensor-based solutions, and real-time hardware applications with a continuous learning mindset and strong technical foundation.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section>
+        <h2>📚 Education</h2>
+        <div class="edu-item">
+            <h3>B.E Electronics and Communication Engineering</h3>
+            <p>Government College of Engineering, Salem</p>
+            <p>2023 – 2027 | CGPA: 77.9%</p>
+        </div>
+    </section>
+
+    <!-- Core ECE Knowledge -->
+    <section>
+        <h2>⚡ Core ECE Knowledge</h2>
+        <div class="core-grid">
+            <div class="core-item">Analog & Digital Electronics</div>
+            <div class="core-item">Electronic Circuits</div>
+            <div class="core-item">Microcontrollers & Embedded</div>
+            <div class="core-item">Communication Systems</div>
+            <div class="core-item">Sensors & Hardware</div>
+            <div class="core-item">Circuit Design & Debugging</div>
+        </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="orbit-section">
+        <h2>🔄 Technical Skills</h2>
+        <div class="skills-container">
+            <div class="skill-badge">IoT Development</div>
+            <div class="skill-badge">Embedded Systems</div>
+            <div class="skill-badge">Arduino Programming</div>
+            <div class="skill-badge">Sensor Interfacing</div>
+            <div class="skill-badge">Circuit Fundamentals</div>
+            <div class="skill-badge">Problem Solving</div>
+            <div class="skill-badge">Microcontroller Basics</div>
+        </div>
+
+        <h3 style="margin: 2rem 0 1rem; color: #2c3e50;">Programming Languages</h3>
+        <div class="prog-badges">
+            <span class="badge">C</span>
+            <span class="badge">Python</span>
+            <span class="badge">C++</span>
+        </div>
+
+        <h3 style="margin: 2rem 0 1rem; color: #2c3e50;">Tools & Technologies</h3>
+        <div class="prog-badges">
+            <span class="badge">Arduino IDE</span>
+            <span class="badge">MATLAB</span>
+            <span class="badge">Tinkercad</span>
+            <span class="badge">VS Code</span>
+        </div>
+    </section>
+
+    <!-- Project -->
+    <section>
+        <h2>💧 Project</h2>
+        <div class="project-card">
+            <h3 style="font-size: 2rem; margin-bottom: 1rem;">Automatic Water Monitoring System</h3>
+            <p style="font-size: 1.2rem; margin-bottom: 1rem;">
+                Developed an IoT-based automatic water level monitoring system using Arduino and sensors for efficient and smart water resource monitoring.
+            </p>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                <span style="background: #FFD700; padding: 0.5rem 1rem; border-radius: 30px;">Team Leader</span>
+                <span style="background: #87CEEB; padding: 0.5rem 1rem; border-radius: 30px;">Arduino</span>
+                <span style="background: #F8C8DC; padding: 0.5rem 1rem; border-radius: 30px;">Sensors</span>
+                <span style="background: #87CEEB; padding: 0.5rem 1rem; border-radius: 30px;">Tinkercad</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section style="text-align: center;">
+        <h2>📧 Contact</h2>
+        <div class="glass-card" style="display: inline-block; padding: 2rem 4rem;">
+            <i class="fas fa-envelope" style="font-size: 3rem; color: #FFD700;"></i>
+            <p style="font-size: 1.5rem; margin-top: 1rem;">sivaranjini.r@ece.student</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <i class="fas fa-feather" style="color: #FFD700; font-size: 2rem;"></i>
+        <p style="margin: 1rem 0; font-size: 1.2rem;">Designed with Natural Luxury & Peacock Elegance</p>
+        <p>© 2025 Sivaranjini R - ECE Portfolio</p>
+    </footer>
+
+    <script>
+        // Particles creation
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            for (let i = 0; i < 20; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 10 + 's';
+                particle.style.background = `rgba(${Math.random() * 255}, ${Math.random() * 200}, ${Math.random() * 255}, 0.3)`;
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Page loaded na particles create pannu
+        window.onload = function() {
+            createParticles();
+            console.log('Portfolio loaded successfully!');
+        };
+    </script>
+</body>
+</html>
